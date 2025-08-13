@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://b83xehkijcv5k"]
+
+[ext_resource type="Texture2D" uid="uid://ck26fa5qkh6x4" path="res://Assets/HackClub Scammer.png" id="1_7k104"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4gyqm"]
+size = Vector2(194, 126)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="EnemyBody2D" type="CharacterBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="EnemyBody2D"]
+texture_filter = 1
+position = Vector2(-7.62939e-06, 1)
+scale = Vector2(0.189941, 0.189349)
+texture = ExtResource("1_7k104")
+
+[node name="Area2D" type="Area2D" parent="EnemyBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EnemyBody2D/Area2D"]
+shape = SubResource("RectangleShape2D_4gyqm")
